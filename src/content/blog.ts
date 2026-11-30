@@ -8,6 +8,7 @@ import ivfPainImage from "@/assets/is-ivf-painful-in-india.jpg";
 import ivfAgeLimitImage from "@/assets/ivf-age-limit-in-india.jpg";
 import singleWomanIvfImage from "@/assets/ivf-for-single-women-in-india.jpg";
 import genderDeterminationImage from "@/assets/is-gender-determination-legal-in-india.jpg";
+import donorEggIvfImage from "@/assets/donor-egg-ivf-in-india.jpg";
 
 export const blogCategories: Category[] = [
   { slug: "surrogacy", name: "Surrogacy Law", description: "Surrogacy (Regulation) Act, 2021 explained." },
@@ -36,6 +37,128 @@ export const blogAuthors: Author[] = [
 ];
 
 export const posts: BlogPost[] = [
+  {
+    slug: "donor-egg-ivf-in-india",
+    title: "Donor Egg IVF in India: Cost, Success Rates & Legal Rights (2026)",
+    description: "Is donor egg IVF legal in India? Understand donor rules, costs, success-rate claims, consent, insurance and parental rights before choosing an ART clinic.",
+    keywords: ["donor egg ivf", "donor egg ivf in india", "donor egg ivf cost in india", "donor egg ivf success rate", "is egg donation legal in india", "donor egg baby legal rights", "egg donor age limit india", "donor egg ivf vs surrogacy", "donor egg ivf consent", "egg donor insurance india"],
+    category: "ivf",
+    tags: ["donors", "patient-rights", "informed-consent", "art-act", "documentation", "clinics"],
+    author: "barkha-dwivedi",
+    publishedAt: "2026-11-30",
+    updatedAt: "2026-11-30",
+    ogImage: donorEggIvfImage,
+    hero: { src: donorEggIvfImage, alt: "Illustrative Indian couple discussing donor-egg IVF consent with a fertility specialist", width: 1733, height: 907 },
+    excerpt: "Can you use donor eggs for IVF in India, who is the legal parent, and what should a clinic quotation include? A question-led guide to treatment, donor safeguards, consent and costs under the ART Act.",
+    body: [
+      { type: "p", text: "Yes, donor-egg IVF is a regulated treatment option in India under the Assisted Reproductive Technology (Regulation) Act, 2021. It involves fertilising a donated egg in a laboratory and transferring an embryo into the woman receiving treatment. The donor provides the egg; she does not carry the recipient's pregnancy. A registered clinic and a registered ART bank have distinct responsibilities, and an informal agreement with a donor is not a substitute for the statutory process." },
+      { type: "p", text: "For patients, the important questions go beyond finding a donor: why is this treatment recommended, what will it cost, what does the consent authorise, and how are the donor and the future child protected? This article explains those decisions for Indian readers. It is general legal and medical information, not a diagnosis, personalised treatment recommendation or advice on a particular dispute." },
+      { type: "image", src: donorEggIvfImage, alt: "Generated illustration of a fertility consultation about donor eggs; not actual clients or clinic staff", width: 1733, height: 907 },
+      { type: "h2", text: "What is donor-egg IVF, and when might it be recommended?", id: "what-is-donor-egg-ivf" },
+      { type: "p", text: "In conventional IVF using your own eggs, eggs are collected from you and fertilised with sperm in a laboratory. In donor-egg IVF, the egg comes from another woman. Sperm may come from a partner or another regulated donor source, depending on the treatment plan and applicable requirements. The resulting embryo is transferred into the recipient's uterus. Egg donation, sperm donation and embryo donation are different arrangements; ask the clinic to specify exactly which is proposed." },
+      { type: "p", text: "A specialist may discuss donor eggs where a patient is not producing usable eggs, where using her own eggs is unlikely to result in pregnancy, or where there is a significant inherited-disease concern. These are possible clinical reasons, not a checklist that automatically makes donation necessary. A low ovarian-reserve result or a failed cycle alone does not tell an online reader whether donor eggs are the right next step." },
+      { type: "p", text: "Ask the specialist to explain the diagnosis, the realistic alternatives and the reasons for recommending a donor now. A second opinion can be useful if you feel rushed or if the explanation is unclear. Counselling should also address the emotional implications of raising a donor-conceived child, the absence of an egg-related genetic link to the recipient, and how you might discuss the child's conception within the family." },
+      { type: "h2", text: "Is egg donation legal in India? Which clinic and bank should you use?", id: "is-egg-donation-legal" },
+      { type: "p", text: "The ART Act permits regulated gamete donation; it does not create a free market for buying eggs. Section 21 requires clinics to obtain donor gametes from banks. Section 27 reserves donor screening and provision of an oocyte donor to a bank registered as an independent entity. Section 33 prohibits selling, purchasing or trading in human gametes and embryos. Avoid social-media offers or brokers promising a privately purchased donor egg." },
+      { type: "p", text: "Before making a payment, request the ART clinic's registration details and the supplying bank's registration details. Confirm that the registration covers the services involved and that the bank is the entity responsible for donor sourcing and screening. A clinic's general reputation, a hospital licence or a laboratory accreditation does not by itself answer the ART-registration question." },
+      { type: "p", text: "Do not assume that a friend or relative can become your donor through a private family agreement. A known-donor proposal needs careful review under the regulated sourcing and confidentiality framework. The safest starting point is a written explanation from the registered clinic and bank, supported by case-specific legal advice where necessary—not an internet template or an informal promise." },
+      { type: "h2", text: "What are the egg-donor age and donation limits?", id: "egg-donor-rules" },
+      { type: "p", text: "Section 27 sets the egg-donor age band at 23–35 years and requires examination for prescribed diseases. It also limits an oocyte donor to donating once in her lifetime, with no more than seven oocytes retrieved. A bank must not supply a single donor's sperm or oocytes to more than one commissioning couple. These safeguards concern donor sourcing and use; they do not guarantee seven mature eggs, seven embryos or a pregnancy." },
+      { type: "ul", items: [
+        "Ask the bank how it verifies the donor's eligibility and previous donation history.",
+        "Ask which prescribed screening has been completed and which medically relevant information can lawfully be shared.",
+        "Clarify how eggs are allocated, identified and recorded throughout the laboratory process.",
+        "Get a written explanation of what happens if no usable eggs or embryos result.",
+        "Check current Rules and Regulations as well as the Act; this summary is not a complete donor-eligibility assessment."
+      ] },
+      { type: "p", text: "The recipient's eligibility is separate from the donor's age. Section 21(g) states that ART services apply to a woman above 21 and below 50, and a man above 21 and below 55. Donor eggs do not automatically remove recipient age limits or medical suitability requirements. Borderline ages, ongoing treatment and court-related situations require an individual assessment rather than a blanket assurance." },
+      { type: "h2", text: "How does the donor-egg IVF process work?", id: "process" },
+      { type: "ol", items: [
+        "Assessment and counselling: review why donor eggs are proposed, the recipient's health, alternatives, risks and likely chances of success.",
+        "Registration and bank checks: confirm the clinic and bank involved and the donor-screening arrangements.",
+        "Written planning: agree the treatment pathway, itemised estimate, cancellation terms and required consent documents.",
+        "Donor care and insurance: complete donor consent and statutory protection before the relevant procedures.",
+        "Egg collection or use of stored eggs: the clinical and laboratory team follows the appropriate plan for the donor material.",
+        "Fertilisation and embryo development: eggs are fertilised with the agreed sperm source; not every egg becomes a usable embryo.",
+        "Recipient preparation and embryo transfer: the specialist plans uterine preparation and transfer according to the recipient's circumstances.",
+        "Follow-up: use the clinic's pregnancy-test schedule and instructions, and document plans for unused material and ongoing storage."
+      ] },
+      { type: "p", text: "Timing depends on donor availability, screening, the laboratory plan and the recipient's clinical readiness. There is no universal schedule suitable for every patient. Do not start or change hormone medicines using another patient's timetable. Ask who coordinates the cycle, who answers questions outside working hours, and which changes would require a revised estimate or consent." },
+      { type: "h2", text: "How much does donor-egg IVF cost in India?", id: "cost" },
+      { type: "p", text: "There is no single national donor-egg IVF tariff established by the ART Act. A headline package may cover only part of the journey, and a quote from one clinic cannot establish a reliable India-wide price. This guide therefore does not invent a rupee range. Compare dated, written estimates for the same treatment scope rather than choosing the lowest advertised figure." },
+      { type: "ul", items: [
+        "Consultations, recipient investigations and any additional assessments.",
+        "Registered-bank services, donor screening and donor-related clinical procedures.",
+        "The donor insurance required under the law, with clear policy and payment details.",
+        "Laboratory fertilisation and whether ICSI is proposed and separately charged.",
+        "Recipient medicines, monitoring, transfer and follow-up investigations.",
+        "Freezing, ongoing storage and any subsequent frozen-embryo transfer.",
+        "Cancellation, an unsuccessful retrieval, no usable embryos and repeat-treatment costs."
+      ] },
+      { type: "p", text: "Ask what the package calls a 'cycle': donor stimulation, egg retrieval, embryo creation or a single transfer. Check whether taxes and medicines are included, what happens if the donor cycle is cancelled, and whether a repeat transfer requires a new payment. These details can change the total far more than a headline discount. Legitimate itemised service costs must not be confused with an unlawful purchase price for gametes." },
+      { type: "links", title: "Compare related treatment expenses", items: [
+        { label: "IVF cost: packages and exclusions", to: "/blog/ivf-cost-in-india" },
+        { label: "ICSI treatment and conventional IVF", to: "/blog/icsi-treatment-in-india" }
+      ] },
+      { type: "h2", text: "What is the donor-egg IVF success rate?", id: "success-rate" },
+      { type: "p", text: "A donor-egg IVF success-rate claim needs a clear definition. A positive pregnancy test, a clinical pregnancy and a live birth are different outcomes. Rates per embryo transfer also differ from rates per cycle started: a per-transfer figure may omit patients who never reached transfer. Ask for the outcome, denominator, reporting period and relevant patient group before comparing percentages." },
+      { type: "p", text: "Donor characteristics, embryo development, sperm factors, laboratory performance and the recipient's uterine and general health can influence treatment. Donor eggs may address an egg-related problem, but they do not remove every cause of infertility or every pregnancy risk. A clinic cannot guarantee a healthy baby solely because the egg is from a younger donor." },
+      { type: "p", text: "This article does not present foreign clinic results or UK national figures as India's success rate. Ask your treating team for an individual prognosis, the uncertainty around it and the reasons behind any recommended additional procedure. Be cautious about guaranteed-success advertisements and add-ons offered without a clear explanation of evidence, risks and extra costs." },
+      { type: "h2", text: "Will the egg donor have parental rights over the baby?", id: "parental-rights" },
+      { type: "p", text: "Genetic contribution and legal parentage are different questions. Under Section 31(1), a child born through ART is deemed the biological child of the commissioning couple and is entitled to the rights and privileges available to a natural child from that couple. Section 31(2) requires a donor to relinquish all parental rights over children born from the donor's gametes. Donation does not make the egg donor a co-parent under this framework." },
+      { type: "p", text: "The recipient is not genetically related through the donated egg, but that does not make her a surrogate when she carries the pregnancy for herself. Explain your family circumstances fully to the clinic and seek individual advice on parentage documentation, particularly for single-woman treatment, separation, death of a partner or cross-border cases. The statutory wording about commissioning couples should not be casually stretched to resolve every family-law question." },
+      { type: "h2", text: "What consent, confidentiality and insurance protections apply?", id: "consent-insurance" },
+      { type: "p", text: "Section 21 requires professional counselling about implications, success chances, advantages, disadvantages, costs and risks. Section 22 requires written informed consent from the parties involved and specific consent concerning reproductive material. Ask for time to read the forms and copies of the signed documents. The discussion should identify the egg and sperm sources, planned procedures and arrangements for material not immediately used." },
+      { type: "p", text: "Section 22(1)(b) requires insurance for twelve months in favour of the oocyte donor, arranged by the commissioning couple or woman through a recognised insurer or agent, for the amount prescribed. This protects the donor in relation to the retrieval process; it is not a promise that the recipient's IVF bill or every future complication is insured. Ask for the policy details and check the applicable rules before treatment." },
+      { type: "p", text: "The Act also contains confidentiality and record-keeping duties. Confidentiality is not the same as a complete absence of records: the clinic and bank must maintain the required information. Ask what medically relevant donor information can be shared and who can access records under the law. UK rules about donor identity disclosure cannot be assumed to apply to treatment in India." },
+      { type: "p", text: "If a commissioning couple wants to withdraw consent, Section 22(4) provides a stage-specific right before embryos or gametes are transferred to the woman's uterus. Notify the clinic promptly in writing and obtain advice about the actual stage reached. Withdrawal does not automatically resolve refunds, already incurred charges, storage decisions or disagreements between parties." },
+      { type: "h2", text: "Is donor-egg IVF the same as surrogacy?", id: "surrogacy-difference" },
+      { type: "p", text: "No. Egg donation identifies whose egg is used; surrogacy identifies another woman who carries the pregnancy for intending parents. A woman receiving a donor-egg embryo and carrying her own pregnancy is not, for that reason alone, in a surrogacy arrangement. If another woman will carry the pregnancy, the separate Surrogacy (Regulation) Act and its eligibility and certification requirements become relevant." },
+      { type: "p", text: "Permission to use donor eggs in ART is not blanket permission to use them in a surrogacy arrangement. Donor-gamete rules for surrogacy require separate scrutiny, including the applicable medical indication and certification. Do not use a donor-egg IVF form as a shortcut for surrogacy approval, and do not assume a clinic's ART registration is sufficient for surrogacy." },
+      { type: "h2", text: "What should you check before paying a donor-egg IVF deposit?", id: "legal-checklist" },
+      { type: "ol", items: [
+        "Understand the medical reason for donor eggs and obtain counselling without pressure.",
+        "Verify the ART clinic and supplying bank registrations.",
+        "Request confirmation of donor eligibility, screening and lawful sourcing.",
+        "Review the donor insurance arrangements and written consent documents.",
+        "Compare an itemised estimate, cancellation terms and repeat-transfer charges.",
+        "Clarify success-rate definitions without accepting a guarantee.",
+        "Agree storage, unused-material and future-contact arrangements in writing.",
+        "Keep reports, consent copies, receipts and written communications; ask about the clinic's grievance cell."
+      ] },
+      { type: "p", text: "If you suspect undisclosed charges, unlawful sourcing or misuse of consent, preserve your documents and seek case-specific advice. A failed treatment cycle alone does not prove negligence, and a complaint does not guarantee compensation. A legal review should distinguish an unsuccessful medical outcome from a breach of a duty, a misleading representation or a contractual dispute." },
+      { type: "links", title: "Sources and further reading", items: [
+        { label: "Official ART Act text: sections 21, 22, 27, 31 and 33", to: "https://judicialacademy.nic.in/sites/default/files/THE%20ASSISTED%20REPRODUCTIVE%20TECHNOLOGY%20%28REGULATION%29%20ACT%2C%202021.pdf" },
+        { label: "Department of Health Research: ART legislation, rules and guidance", to: "https://www.dhr.gov.in/offerings/schemes-and-services/details/art-and-surrogacy-UTMyUTMtQWa" },
+        { label: "HFEA: using donated eggs, sperm or embryos — medical background, not Indian law", to: "https://www.hfea.gov.uk/treatments/explore-all-treatments/using-donated-eggs-sperm-or-embryos-in-treatment" },
+        { label: "HFEA: fertility treatment risks", to: "https://www.hfea.gov.uk/treatments/explore-all-treatments/risks-of-fertility-treatment" }
+      ] },
+      { type: "links", title: "Related legal guides", items: [
+        { label: "IVF age limits in India", to: "/blog/ivf-age-limit-in-india" },
+        { label: "IVF for single women", to: "/blog/ivf-for-single-women-in-india" },
+        { label: "Sperm donation rules", to: "/blog/sperm-donation-in-india" },
+        { label: "Surrogacy laws in India", to: "/blog/surrogacy-laws-in-india" },
+        { label: "ART Act compliance services", to: "/services/art-act-compliance" },
+        { label: "Discuss consent or documentation with Advocate Barkha Dwivedi", to: "/contact" }
+      ] },
+      { type: "p", text: "General information based on the cited sources, not individual medical or legal advice. International medical guidance is background information and does not establish Indian legal rules. Check current legislation, rules and any case-specific orders before acting. The generated illustration does not depict actual clients or medical staff." }
+    ],
+    faqs: [
+      { q: "Is donor-egg IVF legal in India?", a: "Yes, as regulated ART treatment through an appropriately registered clinic and registered bank, with eligibility, screening, consent and other statutory requirements. Private buying or selling of eggs is not the lawful route." },
+      { q: "How much does donor-egg IVF cost in India?", a: "There is no single national tariff. Obtain an itemised written quote covering bank and donor-related services, insurance, laboratory work, recipient medicines, transfer and any storage or repeat treatment." },
+      { q: "What is the donor-egg IVF success rate in India?", a: "No single percentage predicts your result. Ask whether a clinic reports live births or pregnancies, per transfer or per cycle, and request an individual assessment. Donor eggs do not guarantee success." },
+      { q: "What is the egg-donor age limit in India?", a: "Section 27 sets the egg-donor age band at 23–35 years. The bank must also check applicable screening and other eligibility requirements." },
+      { q: "How many times can a woman donate eggs?", a: "Section 27 limits oocyte donation to once in the donor's lifetime and retrieval to no more than seven oocytes. That is not a guarantee of seven usable eggs or embryos." },
+      { q: "Does the egg donor have parental rights?", a: "Section 31(2) requires the donor to relinquish parental rights over children born from the donated gametes. Section 31(1) addresses the child's rights as the commissioning couple's child; unusual family circumstances need individual advice." },
+      { q: "Is donor-egg IVF the same as surrogacy?", a: "No. In donor-egg IVF the recipient may carry her own pregnancy. Surrogacy involves another woman carrying it and is subject to a separate legal framework." },
+      { q: "Is egg-donor insurance mandatory?", a: "Section 22(1)(b) requires twelve months of insurance in favour of the oocyte donor, arranged by the commissioning couple or woman, for the prescribed amount. Check policy terms and current rules." },
+      { q: "Can I buy donor eggs directly from someone online?", a: "Do not use private buying or selling arrangements. The ART Act prohibits trading in gametes and assigns donor sourcing and screening to a registered bank." },
+      { q: "Can donor eggs bypass the IVF age limit?", a: "No automatic exemption follows from using donor eggs. Recipient eligibility under Section 21 and medical suitability still require assessment. Borderline or court-related cases need individual advice." },
+      { q: "Can we withdraw consent before embryo transfer?", a: "Section 22(4) allows a commissioning couple to withdraw the relevant consent before embryos or gametes are transferred to the woman's uterus. Notify the clinic promptly; refunds and storage arrangements are separate questions." },
+      { q: "What documents should I keep?", a: "Keep clinic and bank registration details, your treatment plan, signed consent copies, insurance information, estimates, receipts, reports and written storage arrangements, without demanding unlawful disclosure of confidential donor identity." }
+    ],
+    related: ["ivf-age-limit-in-india", "ivf-for-single-women-in-india", "sperm-donation-in-india", "ivf-cost-in-india"]
+  },
   {
     slug: "is-gender-determination-legal-in-india",
     title: "Is Gender Determination Legal in India? PC-PNDT Act Punishment & Clinic Rules (2026)",
