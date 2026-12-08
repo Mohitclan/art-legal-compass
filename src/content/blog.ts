@@ -9,6 +9,7 @@ import ivfAgeLimitImage from "@/assets/ivf-age-limit-in-india.jpg";
 import singleWomanIvfImage from "@/assets/ivf-for-single-women-in-india.jpg";
 import genderDeterminationImage from "@/assets/is-gender-determination-legal-in-india.jpg";
 import donorEggIvfImage from "@/assets/donor-egg-ivf-in-india.jpg";
+import amhTestImage from "@/assets/amh-test-in-india.jpg";
 
 export const blogCategories: Category[] = [
   { slug: "surrogacy", name: "Surrogacy Law", description: "Surrogacy (Regulation) Act, 2021 explained." },
@@ -37,6 +38,96 @@ export const blogAuthors: Author[] = [
 ];
 
 export const posts: BlogPost[] = [
+  {
+    slug: "amh-test-in-india",
+    title: "AMH Test in India 2026: Cost, Normal Range by Age & What Low AMH Means",
+    description: "What is the AMH test, what does it cost in India, what is a normal AMH level by age, and does low AMH mean you cannot conceive? A plain guide with your legal rights at ART clinics.",
+    keywords: ["amh test", "amh test cost", "amh test cost in india", "amh normal range", "amh level by age", "low amh", "low amh and pregnancy", "high amh pcos", "amh test for ivf", "anti mullerian hormone test", "amh test kab karaye"],
+    category: "ivf",
+    tags: ["patient-rights", "informed-consent", "clinics", "eligibility", "art-act"],
+    author: "barkha-dwivedi",
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    ogImage: amhTestImage,
+    hero: { src: amhTestImage, alt: "Illustrative Indian woman reviewing an AMH blood test report with a fertility doctor", width: 1792, height: 1008 },
+    excerpt: "The AMH test is one of the most searched fertility tests in India. Here is what it measures, what it costs, how to read your number, why low AMH is not a final verdict, and what a clinic must tell you before recommending treatment.",
+    body: [
+      { type: "p", text: "The AMH (Anti-Müllerian Hormone) test is a simple blood test that gives an estimate of a woman's ovarian reserve—roughly, how many eggs remain in the ovaries. It is one of the first tests many Indian fertility clinics order, and a single number on the report can cause a lot of worry. This guide explains what the test can and cannot tell you, what it usually costs, and the rights you have when a clinic uses your AMH result to recommend IVF, donor eggs or egg freezing." },
+      { type: "p", text: "This is general information, not a diagnosis or medical advice. Your doctor reads AMH together with your age, ultrasound findings and medical history." },
+      { type: "image", src: amhTestImage, alt: "Generated illustration of a fertility consultation; not actual clients or clinic staff", width: 1792, height: 1008 },
+      { type: "h2", text: "What is the AMH test?", id: "what-is-amh" },
+      { type: "p", text: "AMH is a hormone made by small developing follicles in the ovaries. More follicles usually means a higher AMH level. Because it reflects the pool of follicles, doctors use it as one marker of ovarian reserve. It is usually reported in ng/mL (some labs use pmol/L, so check the unit on your report)." },
+      { type: "p", text: "Unlike some hormone tests, AMH is relatively stable through the menstrual cycle, so many labs allow it on any day. Hormonal contraceptives and some conditions can lower the reading, so tell the doctor about any medicines you take." },
+      { type: "h2", text: "AMH test cost in India", id: "cost" },
+      { type: "p", text: "There is no fixed national price. The cost depends on the city, the laboratory, whether the test is done inside a fertility clinic or a standalone diagnostic lab, and whether it is part of a fertility package. Many diagnostic labs list it in the range of a few thousand rupees or less. Compare a few accredited labs and ask for the price in writing before the sample is taken." },
+      { type: "ul", items: [
+        "Ask whether the price includes sample collection (home collection may cost extra).",
+        "Check whether the lab is accredited and which testing method it uses—results from different methods can differ slightly.",
+        "If a clinic bundles AMH into a package, ask for an itemised list of every test included.",
+        "Keep the original report; repeating the test at another lab without reason adds cost and confusion."
+      ] },
+      { type: "h2", text: "Normal AMH level by age", id: "normal-range" },
+      { type: "p", text: "AMH naturally falls with age. Labs use different reference ranges, so always compare your result with the range printed on your own report. As a rough guide often used in clinics:" },
+      { type: "ul", items: [
+        "Around 1.0 to 3.5 ng/mL is commonly treated as a typical range for women of reproductive age.",
+        "Below about 1.0 ng/mL is often described as low ovarian reserve.",
+        "Above about 3.5 to 4 ng/mL may be called high and is sometimes seen with PCOS.",
+        "Values are usually higher in the twenties and fall gradually through the thirties and forties."
+      ] },
+      { type: "p", text: "These figures are indicative only. A number slightly outside a range is not a diagnosis by itself." },
+      { type: "h2", text: "Does low AMH mean I cannot get pregnant?", id: "low-amh" },
+      { type: "p", text: "No. Low AMH suggests fewer eggs remain, but it does not measure egg quality, and it does not on its own predict whether you can conceive naturally. Many women with low AMH conceive, especially at younger ages. Where it matters most is in IVF planning: it helps doctors estimate how the ovaries may respond to stimulation medicines and choose a dose." },
+      { type: "p", text: "Be cautious if a low AMH result is used to push you quickly into expensive treatment or donor eggs without a full explanation. You are entitled to understand the reasoning and to take time, or a second opinion, before agreeing." },
+      { type: "h2", text: "What does high AMH mean?", id: "high-amh" },
+      { type: "p", text: "A high AMH level may indicate many follicles and is often seen in women with PCOS. It can also mean a stronger response to IVF medicines, which raises the risk of ovarian hyperstimulation, so doctors may adjust the treatment plan. High AMH is not a diagnosis of PCOS on its own." },
+      { type: "h2", text: "When should you get an AMH test?", id: "when" },
+      { type: "ul", items: [
+        "When planning IVF, IUI or egg freezing, so the doctor can plan medicine doses.",
+        "After trying to conceive for some time without success, as part of a wider fertility work-up.",
+        "If you are thinking about delaying pregnancy and want information for planning—with the understanding that it does not predict natural fertility precisely.",
+        "Before or after ovarian surgery, if your doctor advises it."
+      ] },
+      { type: "h2", text: "AMH, IVF and your legal rights under the ART Act", id: "legal-rights" },
+      { type: "p", text: "When an AMH result leads to IVF, egg retrieval, egg freezing or donor-egg treatment, the Assisted Reproductive Technology (Regulation) Act, 2021 applies. ART procedures should be performed only at registered ART clinics and banks. The Act requires written informed consent and counselling about the procedure, its likely success and its risks before treatment." },
+      { type: "ul", items: [
+        "Ask for the clinic's ART registration details before paying for treatment.",
+        "Ask the doctor to explain in writing why a treatment is recommended based on your results.",
+        "Do not sign consent forms you do not understand; ask for an explanation in a language you are comfortable with.",
+        "ART services under the Act apply to women above 21 and below 50; a low or high AMH does not change these age limits.",
+        "If donor eggs are suggested, they must come through a registered ART bank—never a private purchase."
+      ] },
+      { type: "h2", text: "Questions to ask your doctor about your AMH report", id: "questions" },
+      { type: "ol", items: [
+        "What is my AMH value and which reference range and unit does this lab use?",
+        "How does my result fit with my age and ultrasound (antral follicle count)?",
+        "Does this change my chances of natural conception, or only my IVF plan?",
+        "What are my options, and what does each one cost?",
+        "Is there any reason to repeat the test?"
+      ] },
+      { type: "h2", text: "Related guides", id: "related" },
+      { type: "links", items: [
+        { label: "Egg freezing cost in India", to: "/blog/egg-freezing-cost-in-india" },
+        { label: "IVF age limit in India", to: "/blog/ivf-age-limit-in-india" },
+        { label: "Donor egg IVF in India", to: "/blog/donor-egg-ivf-in-india" },
+        { label: "IVF cost in India", to: "/blog/ivf-cost-in-india" },
+        { label: "Talk to Advocate Barkha Dwivedi about clinic consent or disputes", to: "/contact" }
+      ] },
+      { type: "p", text: "General information only, not medical or legal advice. Reference ranges vary by laboratory. The illustration is generated and does not show real clients or staff." }
+    ],
+    faqs: [
+      { q: "What is the AMH test?", a: "A blood test that measures Anti-Müllerian Hormone, used as one estimate of how many eggs remain in the ovaries (ovarian reserve)." },
+      { q: "What is the AMH test cost in India?", a: "There is no fixed national price. It varies by city and lab; many diagnostic labs list it at a few thousand rupees or less. Get the price in writing and check whether collection is included." },
+      { q: "What is a normal AMH level?", a: "Around 1.0 to 3.5 ng/mL is commonly treated as typical for women of reproductive age, but ranges vary by lab and age. Compare with the range on your own report." },
+      { q: "Can I get pregnant with low AMH?", a: "Yes, many women with low AMH conceive. Low AMH suggests fewer eggs, not poor egg quality, and does not by itself predict natural fertility." },
+      { q: "Does high AMH mean PCOS?", a: "High AMH is often seen with PCOS, but it is not a diagnosis on its own. Doctors use other criteria too." },
+      { q: "On which day of the period should the AMH test be done?", a: "AMH is fairly stable through the cycle, so many labs test on any day. Follow your doctor's or lab's instructions." },
+      { q: "Is fasting needed for the AMH test?", a: "Usually not, but confirm with your lab, especially if other tests are taken in the same sample." },
+      { q: "Can AMH be increased?", a: "No treatment reliably raises the number of eggs. Be cautious of products or packages promising to 'increase AMH'. Discuss any supplement with your doctor." },
+      { q: "Does low AMH mean I need donor eggs?", a: "Not automatically. Donor eggs are one option a doctor may discuss after a full assessment. Under the ART Act they must come through a registered bank with written informed consent." },
+      { q: "What legal rights do I have if a clinic recommends IVF based on AMH?", a: "You should be treated at a registered ART clinic, receive counselling and give written informed consent, and you can ask for the reasons and costs in writing or seek a second opinion." }
+    ],
+    related: ["egg-freezing-cost-in-india", "ivf-age-limit-in-india", "donor-egg-ivf-in-india", "ivf-cost-in-india"]
+  },
   {
     slug: "donor-egg-ivf-in-india",
     title: "Donor Egg IVF in India: Cost, Success Rates & Legal Rights (2026)",
