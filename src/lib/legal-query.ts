@@ -21,11 +21,14 @@ const responseSchema = z.object({
 
 export function requireAcceptedQuery(body: unknown): void {
   const parsed = responseSchema.safeParse(body);
-  if (!parsed.success || (parsed.data.success !== true && parsed.data.success !== "true")) {
+  if (!parsed.success) {
     throw new Error("The email service did not accept your query. Please try again, or use email or WhatsApp below.");
   }
   if (/activat|confirm.{0,30}email|verify.{0,30}email/i.test(parsed.data.message ?? "")) {
     throw new Error("Email delivery is awaiting activation. Please contact us by email or WhatsApp below.");
+  }
+  if (parsed.data.success !== true && parsed.data.success !== "true") {
+    throw new Error("The email service did not accept your query. Please try again, or use email or WhatsApp below.");
   }
 }
 
