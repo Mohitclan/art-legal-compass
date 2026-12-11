@@ -1,20 +1,9 @@
 import { useState } from "react";
 import { MessageSquare } from "lucide-react";
-import { z } from "zod";
 import { toast } from "@/hooks/use-toast";
-
-const FORMSUBMIT_ENDPOINT = "https://formsubmit.co/infertilitylegalsolutions@gmail.com";
-
-const schema = z.object({
-  name: z.string().trim().min(2, "Please enter your full name").max(100),
-  email: z.string().trim().email("Enter a valid email address").max(255),
-  phone: z.string().trim().max(30).optional().or(z.literal("")),
-  country: z.string().trim().min(2, "Country is required").max(80),
-  subject: z.string().trim().min(3, "Subject is required").max(150),
-  message: z.string().trim().min(20, "Message should be at least 20 characters").max(2000),
-});
-
-type FormState = z.infer<typeof schema>;
+import { Button } from "@/components/ui/button";
+import { legalQuerySchema, sendLegalQuery, LEGAL_QUERY_EMAIL, type LegalQueryValues as FormState } from "@/lib/legal-query";
+import { useNavigate } from "react-router-dom";
 
 const initial: FormState = {
   name: "",
@@ -28,13 +17,17 @@ const initial: FormState = {
 const LegalQueryForm = () => {
   const [values, setValues] = useState<FormState>(initial);
   const [pending, setPending] = useState(false);
+  const [error, setError] = useState("");
+  const navigate = useNavigate();
 
   const update = (k: keyof FormState) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
     setValues((v) => ({ ...v, [k]: e.target.value }));
 
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const parsed = schema.safeParse(values);
+    if (pending) return;
+    setError("");
+    const parsed = legalQuerySchema.safeParse(values);
     if (!parsed.success) {
       toast({
         title: "Please review the form",
@@ -45,26 +38,24 @@ const LegalQueryForm = () => {
     }
     setPending(true);
     try {
-      const form = e.currentTarget;
-      const data = new FormData(form);
-      const res = await fetch(FORMSUBMIT_ENDPOINT, {
-        method: "POST",
-        body: data,
-        headers: { Accept: "application/json" },
-      });
-      if (!res.ok) throw new Error("Submission failed");
-      // Fire analytics only on success.
-      const { trackContactSubmit } = await import("@/lib/analytics/events");
-      trackContactSubmit("legal-query-form");
-      window.location.href = "/query-success";
+      await sendLegalQuery(parsed.data, window.location.href);
+      // Analytics must never turn an accepted submission into an apparent failure.
+      void import("@/lib/analytics/events").then(({ trackContactSubmit }) => {
+        trackContactSubmit("legal-query-form");
+      }).catch(() => {});
+      navigate("/query-success", { state: { accepted: true } });
     } catch (err) {
+      const description = err instanceof Error && err.name === "TimeoutError"
+        ? "The email service did not respond in time. Delivery is unconfirmed; your entries remain below. Please contact us directly."
+        : err instanceof Error ? err.message : "Delivery could not be confirmed. Please contact us directly.";
+      setError(description);
       toast({
         title: "Could not send your query",
-        description: "Please try again or contact us directly.",
+        description,
         variant: "destructive",
       });
       setPending(false);
-    }
+    } finally { setPending(false); }
   };
 
   return (
@@ -85,22 +76,15 @@ const LegalQueryForm = () => {
 
         <form
           onSubmit={onSubmit}
-          action={FORMSUBMIT_ENDPOINT}
-          method="POST"
           className="bg-card border border-border rounded-lg shadow-sm p-6 md:p-8 space-y-5"
         >
-          {/* FormSubmit config */}
-          <input type="hidden" name="_subject" value="Website Legal Query" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="hidden" name="_next" value="/query-success" />
-
           <div className="grid md:grid-cols-2 gap-5">
             <Field label="Full Name" required htmlFor="lq-name">
               <input
                 id="lq-name"
                 name="name"
                 required
+                maxLength={100}
                 value={values.name}
                 onChange={update("name")}
                 className={inputCls}
@@ -112,16 +96,20 @@ const LegalQueryForm = () => {
                 name="email"
                 type="email"
                 required
+                maxLength={255}
                 value={values.email}
                 onChange={update("email")}
                 className={inputCls}
               />
             </Field>
-            <Field label="Phone Number" htmlFor="lq-phone">
+            <Field label="Phone Number" required htmlFor="lq-phone">
               <input
                 id="lq-phone"
                 name="phone"
                 type="tel"
+                required
+                minLength={7}
+                maxLength={30}
                 value={values.phone}
                 onChange={update("phone")}
                 className={inputCls}
@@ -132,6 +120,7 @@ const LegalQueryForm = () => {
                 id="lq-country"
                 name="country"
                 required
+                maxLength={80}
                 value={values.country}
                 onChange={update("country")}
                 className={inputCls}
@@ -144,6 +133,7 @@ const LegalQueryForm = () => {
               id="lq-subject"
               name="subject"
               required
+              maxLength={150}
               value={values.subject}
               onChange={update("subject")}
               className={inputCls}
@@ -157,6 +147,7 @@ const LegalQueryForm = () => {
               required
               rows={6}
               minLength={20}
+              maxLength={2000}
               value={values.message}
               onChange={update("message")}
               className="w-full px-4 py-3 rounded-md border border-border bg-background text-foreground outline-none focus:border-gold transition-colors resize-y"
@@ -164,13 +155,19 @@ const LegalQueryForm = () => {
           </Field>
 
           <div className="pt-2">
-            <button
+            {error && <p role="alert" className="text-destructive mb-4">{error}</p>}
+            <Button
               type="submit"
               disabled={pending}
               className="w-full sm:w-auto h-12 px-8 rounded-md bg-gradient-gold text-primary font-semibold shadow-gold hover:opacity-90 hover:scale-[1.02] transition-all disabled:opacity-60 disabled:cursor-not-allowed"
             >
               {pending ? "Sending…" : "Send Query"}
-            </button>
+            </Button>
+            <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              <a className="text-primary underline break-all" href={`mailto:${LEGAL_QUERY_EMAIL}`}>Email us directly</a>
+              <a className="text-primary underline" href="https://wa.me/918392931025?text=Hello%2C%20I%20would%20like%20a%20legal%20consultation." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a className="text-primary underline" href="tel:+918392931025">Call +91 8392931025</a>
+            </div>
           </div>
         </form>
       </div>

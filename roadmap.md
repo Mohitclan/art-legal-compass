@@ -1,3 +1,4 @@
 # Current task
-- [x] Add a distinct donor-egg IVF article using India search data and verified sources.
-- [x] Refresh the sitemap and verify the article, image, FAQs and mobile display.
+- [ ] Check whether previous contact queries can be recovered from FormSubmit.
+- [ ] Correct the legal-query submission and confirmation flow; retain direct contact alternatives.
+- [ ] Test successful and failed submissions and verify a real FormSubmit response.

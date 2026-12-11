@@ -1,2 +1,3 @@
 Blog posts are stored in the typed `src/content/blog.ts` collection so existing listing, article SEO schemas, and sitemap generation discover each article automatically.
 Article illustrations live in `src/assets` and are imported into content so Vite fingerprints and serves them without external hotlinks.
+Legal queries use the user-selected FormSubmit AJAX service with validated fields and checked JSON acceptance; never equate HTTP success with mailbox delivery or silently introduce a different lead destination.

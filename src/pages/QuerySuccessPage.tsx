@@ -1,13 +1,15 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { CheckCircle2 } from "lucide-react";
 import SEO from "@/components/SEO";
 
 const QuerySuccessPage = () => {
+  const location = useLocation();
+  const accepted = location.state?.accepted === true;
   return (
     <>
       <SEO
-        title="Query Received | Infertility Legal Solutions"
-        description="Thank you for contacting Advocate Barkha Dwivedi. Your legal query has been received."
+        title="Legal Query | Infertility Legal Solutions"
+        description="Contact Advocate Barkha Dwivedi about your legal query."
         path="/query-success"
         robots="noindex, follow"
       />
@@ -17,10 +19,10 @@ const QuerySuccessPage = () => {
             <CheckCircle2 className="w-8 h-8 text-primary" />
           </div>
           <h1 className="font-playfair text-3xl md:text-4xl font-bold text-primary mb-4">
-            Thank you for your query
+            {accepted ? "Thank you for your query" : "Contact our legal team"}
           </h1>
           <p className="text-muted-foreground text-lg mb-8">
-            Our legal team has received your message and will contact you as soon as possible.
+            {accepted ? "Your query has been accepted by our email service. For urgent matters, please contact us directly." : "Please use our contact form, email, or WhatsApp to send your legal query."}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
