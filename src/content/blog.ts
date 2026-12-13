@@ -10,6 +10,7 @@ import singleWomanIvfImage from "@/assets/ivf-for-single-women-in-india.jpg";
 import genderDeterminationImage from "@/assets/is-gender-determination-legal-in-india.jpg";
 import donorEggIvfImage from "@/assets/donor-egg-ivf-in-india.jpg";
 import amhTestImage from "@/assets/amh-test-in-india.jpg";
+import hsgTestImage from "@/assets/hsg-test-in-india.jpg";
 
 export const blogCategories: Category[] = [
   { slug: "surrogacy", name: "Surrogacy Law", description: "Surrogacy (Regulation) Act, 2021 explained." },
@@ -38,6 +39,403 @@ export const blogAuthors: Author[] = [
 ];
 
 export const posts: BlogPost[] = [
+  {
+    "slug": "hsg-test-in-india",
+    "title": "HSG Test in India: Cost, Pain, Procedure & Patient Rights (2026)",
+    "description": "Is the HSG test painful? Learn what affects HSG test cost in India, when it is done, what blocked-tube results mean, and your consent rights before IVF.",
+    "keywords": [
+        "hsg test",
+        "hsg test cost",
+        "hsg test cost in india",
+        "hsg test painful",
+        "is hsg test painful",
+        "hsg test procedure",
+        "hsg test full form",
+        "pregnancy after hsg test",
+        "blocked fallopian tubes",
+        "hsg test report",
+        "hsg vs iui",
+        "hsg test patient rights india"
+    ],
+    "category": "ivf",
+    "tags": [
+        "patient-rights",
+        "informed-consent",
+        "documentation",
+        "clinics",
+        "art-act"
+    ],
+    "author": "barkha-dwivedi",
+    "publishedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "ogImage": hsgTestImage,
+    "hero": {
+        "src": hsgTestImage,
+        "alt": "Illustrative Indian woman discussing HSG fertility testing with a doctor",
+        "width": 1200,
+        "height": 675
+    },
+    "excerpt": "What does an HSG test cost in India, does it hurt, and does a blocked-tube report mean IVF? A question-focused guide to preparation, pain relief, results and consent.",
+    "body": [
+        {
+            "type": "p",
+            "text": "If your fertility doctor has recommended an HSG test, you probably have three immediate questions: what will it cost, will it hurt, and what happens if the report says a fallopian tube is blocked? HSG stands for hysterosalpingography. It is an X-ray examination that helps doctors assess the inside of the uterus and whether the fallopian tubes are open. It is an investigation, not IVF, and an abnormal result does not automatically mean you must start expensive fertility treatment."
+        },
+        {
+            "type": "p",
+            "text": "This India-focused guide answers practical questions about the appointment, pain relief, prices and reports. It also explains what to document before consenting to a test or moving into assisted reproductive treatment. The medical explanations draw on RadiologyInfo, a patient resource from the American College of Radiology and Radiological Society of North America, and ACOG patient guidance. It is general information, not an individual diagnosis or medical or legal advice."
+        },
+        {
+            "type": "image",
+            "src": hsgTestImage,
+            "alt": "Generated editorial illustration of an Indian woman discussing fertility testing with a doctor; not actual patients or clinic staff",
+            "width": 1200,
+            "height": 675
+        },
+        {
+            "type": "h2",
+            "text": "What is an HSG test, and why is it recommended?",
+            "id": "what-is-hsg"
+        },
+        {
+            "type": "p",
+            "text": "During HSG, contrast material is introduced through the cervix into the uterus. Fluoroscopy, a form of X-ray imaging, shows the contrast as it travels through the uterine cavity and fallopian tubes. The radiologist looks at the shape of the cavity and whether contrast passes through the tubes. This can provide information about tubal obstruction and some abnormalities inside the uterus."
+        },
+        {
+            "type": "p",
+            "text": "Your doctor may recommend it as part of an investigation into difficulty conceiving or for selected uterine problems associated with repeated miscarriages. Ask what specific question the test is meant to answer in your case. A referral should have a clinical purpose, not simply be a compulsory purchase inside a fertility package. HSG does not measure ovarian reserve, egg quality or sperm quality, and it cannot explain every possible cause of infertility."
+        },
+        {
+            "type": "h2",
+            "text": "HSG test cost in India: what should your quotation include?",
+            "id": "hsg-test-cost"
+        },
+        {
+            "type": "p",
+            "text": "There is no single national HSG price. A hospital, independent radiology centre and fertility clinic may quote different amounts, and the services included can differ. This guide does not provide an unverified city-wise tariff. Obtain a current written quotation from the facility you are considering, then compare like-for-like services rather than the headline price alone."
+        },
+        {
+            "type": "ul",
+            "items": [
+                "Ask whether the quoted fee includes the contrast material, catheter, imaging and radiologist’s report.",
+                "Check whether an initial consultation or a separate report-review consultation is charged additionally.",
+                "Ask whether a pregnancy test, infection screening or other preparation is required and separately billed.",
+                "Confirm whether medicines or any proposed pain-relief or sedation service cost extra.",
+                "Find out what happens to the booking fee if the test is postponed for medical reasons.",
+                "If using insurance, ask the insurer about this specific diagnostic investigation and obtain written confirmation of cover; do not assume fertility-related expenses are included."
+            ]
+        },
+        {
+            "type": "p",
+            "text": "If HSG is bundled with other tests, request an itemised estimate and ask which tests are necessary for you. A cheaper quote is not automatically unsafe, and a higher price does not guarantee a better result. The useful comparison is the clinical recommendation, qualified staff, explanation of risks, report quality and transparent charges. Keep the referral, quotation, payment receipt and report together."
+        },
+        {
+            "type": "h2",
+            "text": "Is the HSG test painful?",
+            "id": "is-hsg-painful"
+        },
+        {
+            "type": "p",
+            "text": "HSG can cause discomfort and cramping, particularly when the catheter is placed and contrast is introduced. Some people describe period-like cramps; others experience more pain. Individual experiences vary, so neither “completely painless” nor “always extremely painful” is a responsible promise. Anxiety is understandable, and the team should explain what you might feel without dismissing your concerns."
+        },
+        {
+            "type": "p",
+            "text": "Discuss pain relief when the test is first recommended, rather than waiting until you are on the examination table. ACOG describes options that may include an appropriate pain reliever before the procedure or local anaesthesia. What is suitable depends on your medical history and the facility. Do not take a medicine, change its dose or arrange antibiotics just because someone online recommended it."
+        },
+        {
+            "type": "p",
+            "text": "Ask how you can tell the team if pain becomes difficult to tolerate and what they will do if you need a pause. If sedation is proposed, clarify why it is needed, its risks, preparation, extra cost and arrangements for getting home. Do not assume sedation is mandatory for every HSG or that it removes the need for informed consent."
+        },
+        {
+            "type": "h2",
+            "text": "When should HSG be done, and who should postpone it?",
+            "id": "timing-and-safety"
+        },
+        {
+            "type": "p",
+            "text": "HSG is generally scheduled after menstrual bleeding has finished and before ovulation, to reduce the chance of performing it during an early pregnancy. RadiologyInfo describes scheduling seven to ten days after the first day of the period, before ovulation. Your own cycle and the facility’s instructions determine the appointment; this is not a universal instruction to book a particular day without speaking to the doctor."
+        },
+        {
+            "type": "ul",
+            "items": [
+                "Tell the team if you could be pregnant, have an irregular cycle or have had a missed period.",
+                "Disclose active pelvic infection, an untreated sexually transmitted infection or symptoms that could suggest infection.",
+                "Report any previous reaction to iodinated contrast, and all relevant allergies and medicines.",
+                "Tell the doctor about bleeding, recent illness or other medical conditions before the appointment.",
+                "Ask whether pregnancy testing or infection screening is needed and how to prepare."
+            ]
+        },
+        {
+            "type": "p",
+            "text": "Do not proceed if pregnancy is suspected or there is an active pelvic infection; obtain clinical advice about postponement. Follow the centre’s specific instructions about intercourse, food, drink and medicines. Preparation can differ when sedation is planned. If your period changes after booking, contact the facility instead of assuming the original appointment remains suitable."
+        },
+        {
+            "type": "h2",
+            "text": "What happens during the HSG appointment?",
+            "id": "procedure"
+        },
+        {
+            "type": "ol",
+            "items": [
+                "The clinician reviews the referral, cycle timing, pregnancy possibility, allergies and relevant history, and explains the procedure.",
+                "You change as needed and lie on an examination table in a position similar to a pelvic examination.",
+                "A speculum is used to access the cervix, and a catheter is placed so contrast can be introduced.",
+                "The radiologist obtains images as contrast fills the uterine cavity and passes towards the tubes; you may be asked to change position.",
+                "The catheter is removed, the team checks that the necessary images have been obtained, and you receive aftercare instructions.",
+                "A radiologist interprets the images and provides a report for discussion with the referring doctor."
+            ]
+        },
+        {
+            "type": "p",
+            "text": "HSG is commonly performed as an outpatient examination. The imaging itself may be brief, but the whole visit includes preparation and checks; RadiologyInfo describes an examination taking about thirty minutes. Ask the facility how much time to allow, whether someone should accompany you and when the written report will be ready. A quick procedure still deserves a proper explanation."
+        },
+        {
+            "type": "h2",
+            "text": "What does a normal or blocked-tube HSG report mean?",
+            "id": "report-results"
+        },
+        {
+            "type": "p",
+            "text": "A report indicating contrast passes through both tubes generally suggests they are open at the time of the examination. That is useful information, but it is not a guarantee of conception or a complete assessment of fertility. Ovulation, sperm factors, age and other medical issues still matter. The treating doctor should explain the result alongside the rest of your investigations."
+        },
+        {
+            "type": "p",
+            "text": "If the report suggests obstruction, ask whether one or both tubes are affected, where the finding is located and how confident the interpretation is. Ask whether further evaluation would change the treatment recommendation. Do not make a major financial commitment based only on a phrase you have read in a report without a clinical discussion. Equally, do not disregard a concerning result because an online account describes a different experience."
+        },
+        {
+            "type": "p",
+            "text": "Request the signed report and information about obtaining the images. If you seek a second opinion, sharing the original images as well as the report can help avoid unnecessary repeat testing. An unclear report should lead to clarification, not an automatic repeat appointment or an immediate IVF booking."
+        },
+        {
+            "type": "h2",
+            "text": "Can you get pregnant after HSG? Does it open blocked tubes?",
+            "id": "pregnancy-after-hsg"
+        },
+        {
+            "type": "p",
+            "text": "Pregnancy can occur after HSG, but no responsible source can predict your personal chance from the test alone. RadiologyInfo notes that the examination can potentially open blocked tubes. That possibility is not a guarantee that an obstruction will be corrected, and HSG should not be sold as a guaranteed fertility treatment. The reason for the test remains an appropriate diagnostic assessment."
+        },
+        {
+            "type": "p",
+            "text": "Ask your treating doctor when it is appropriate to resume intercourse or try to conceive, taking into account your symptoms, test findings and any medication. Do not follow an internet claim that everyone must try immediately or that a fixed percentage will conceive within a certain number of months. Individual advice matters more than a testimonial."
+        },
+        {
+            "type": "h2",
+            "text": "HSG, AMH, IUI and IVF: what is the difference?",
+            "id": "hsg-vs-other-tests"
+        },
+        {
+            "type": "ul",
+            "items": [
+                "HSG assesses the uterine cavity and whether the fallopian tubes are open using contrast and X-ray imaging.",
+                "AMH is a blood test used as one marker of ovarian reserve; it does not show whether a tube is blocked.",
+                "IUI is a treatment in which prepared sperm is placed in the uterus; it is not the same procedure as introducing HSG contrast.",
+                "IVF involves fertilisation outside the body and embryo transfer. A recommendation for HSG does not by itself mean IVF is necessary."
+            ]
+        },
+        {
+            "type": "p",
+            "text": "A clinician considers tubal findings together with the wider fertility assessment when discussing options. Whether IUI, IVF, further investigation or another approach is suitable is a medical decision. You can ask for the reasons, alternatives, likely benefits, risks and expected costs of each proposed next step, and take a second opinion before paying for a treatment package."
+        },
+        {
+            "type": "links",
+            "title": "Understand the related investigations and treatments",
+            "items": [
+                {
+                    "label": "AMH test in India: what the result can tell you",
+                    "to": "/blog/amh-test-in-india"
+                },
+                {
+                    "label": "IUI treatment cost and process",
+                    "to": "/blog/iui-treatment-cost-in-india"
+                },
+                {
+                    "label": "IVF cost in India",
+                    "to": "/blog/ivf-cost-in-india"
+                },
+                {
+                    "label": "Is IVF painful?",
+                    "to": "/blog/is-ivf-painful-in-india"
+                }
+            ]
+        },
+        {
+            "type": "h2",
+            "text": "After HSG: what is expected, and when should you seek help?",
+            "id": "aftercare"
+        },
+        {
+            "type": "p",
+            "text": "Brief cramps and light vaginal spotting can occur after HSG. RadiologyInfo notes that spotting may continue for a few days. Ask your team what they consider expected and when to contact them, and obtain the facility’s aftercare instructions before leaving. Arrange help getting home if you feel unwell or if sedation means you should not drive."
+        },
+        {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Seek medical help for concerning symptoms",
+            "text": "Contact your treating team promptly for severe or worsening abdominal pain, fever, heavy bleeding, foul-smelling discharge, persistent vomiting or fainting after HSG. Difficulty breathing or a severe allergic reaction requires emergency medical care. Do not wait for an online legal query to be answered."
+        },
+        {
+            "type": "p",
+            "text": "The procedure uses a small amount of ionising radiation, and possible complications include infection or a contrast reaction. It is not risk-free. Discuss your individual risk and why the expected diagnostic benefit justifies the test. A patient information sheet supports that conversation but cannot replace a clinician answering your specific concerns."
+        },
+        {
+            "type": "h2",
+            "text": "Consent, privacy and your rights at an Indian fertility clinic",
+            "id": "patient-rights"
+        },
+        {
+            "type": "p",
+            "text": "HSG is a diagnostic investigation and is not, by itself, an IVF procedure. Do not assume every standalone HSG provider is an ART clinic solely because it performs this test. Nevertheless, you should understand the examination, the proposed pain-relief plan, material risks, alternatives and charges before agreeing. Ask who will perform the examination and how your privacy will be protected during an intimate procedure."
+        },
+        {
+            "type": "p",
+            "text": "If your assessment leads to ART treatment such as IVF, the Assisted Reproductive Technology (Regulation) Act, 2021 becomes directly relevant. Section 21 addresses the general duties of ART clinics and banks, and section 22 addresses written informed consent. Confirm the treatment clinic’s ART registration and request an explanation of the proposed treatment, prospects, disadvantages, costs, side effects and risks. Consent for HSG is not blanket authorisation for IVF, donor treatment or a separate procedure."
+        },
+        {
+            "type": "p",
+            "text": "Keep copies of consent forms and ask questions in a language you understand. Do not sign a blank form or accept a guarantee of pregnancy. Ask how records and images will be shared, who can access them and how you can obtain copies. If an insurer, another clinic or another person needs your medical documents, clarify what is being shared and why."
+        },
+        {
+            "type": "h2",
+            "text": "What if you were charged unexpectedly or a clinic dismissed your concerns?",
+            "id": "clinic-disputes"
+        },
+        {
+            "type": "p",
+            "text": "Start by requesting a written explanation from the facility and a copy of the relevant estimate, consent and clinical record. Record dates, the issue raised and the response received. If the dispute is about an unexpected charge, identify the specific line item. If it concerns a procedure or consent, preserve the referral and the explanation you were given rather than relying only on a verbal recollection."
+        },
+        {
+            "type": "p",
+            "text": "A failed fertility outcome or discomfort during an HSG does not automatically establish negligence. Conversely, a signed form does not answer every question about whether consent was properly obtained. The appropriate response depends on the evidence, provider and facts. A fertility-law advocate can review documentation and help identify suitable complaint or legal options; urgent symptoms still require a clinician, not a legal consultation."
+        },
+        {
+            "type": "links",
+            "title": "Legal guidance for treatment and clinic documentation",
+            "items": [
+                {
+                    "label": "IVF legal services",
+                    "to": "/services/ivf-legal-services"
+                },
+                {
+                    "label": "ART Act compliance",
+                    "to": "/services/art-act-compliance"
+                },
+                {
+                    "label": "Contact Advocate Barkha Dwivedi",
+                    "to": "/contact"
+                }
+            ]
+        },
+        {
+            "type": "h2",
+            "text": "Your HSG appointment checklist",
+            "id": "appointment-checklist"
+        },
+        {
+            "type": "ol",
+            "items": [
+                "Confirm why HSG is recommended and the correct timing for your cycle.",
+                "Discuss pregnancy possibility, infection, contrast allergies and relevant medicines.",
+                "Get an itemised quotation and clarify postponement and refund terms.",
+                "Discuss pain relief, consent and any sedation arrangements before the examination.",
+                "Bring the referral and earlier relevant reports; ask whether an accompanying person is advisable.",
+                "Obtain the report, access to images, aftercare instructions and a contact number.",
+                "Review the findings with your treating doctor before paying for the next treatment."
+            ]
+        },
+        {
+            "type": "h2",
+            "text": "Sources and further reading",
+            "id": "sources"
+        },
+        {
+            "type": "links",
+            "title": "Medical and legal sources",
+            "items": [
+                {
+                    "label": "RadiologyInfo: Hysterosalpingography — preparation, procedure, risks and limitations",
+                    "to": "https://www.radiologyinfo.org/en/info/hysterosalp"
+                },
+                {
+                    "label": "ACOG: Hysterosalpingography — patient questions and pain-relief options",
+                    "to": "https://www.acog.org/womens-health/faqs/hysterosalpingography"
+                },
+                {
+                    "label": "Apollo Fertility: HSG patient information",
+                    "to": "https://www.apollofertility.com/treatment/hsg"
+                },
+                {
+                    "label": "India Code: ART Act — section 21, general duties",
+                    "to": "https://www.indiacode.nic.in/show-data?actid=AC_CEN_12_72_00001_202142_1643274805540&orderno=21&sectionId=62790&sectionno=21"
+                },
+                {
+                    "label": "India Code: ART Act — section 22, written informed consent",
+                    "to": "https://www.indiacode.nic.in/show-data?abv=CEN&actid=AC_CEN_12_72_00001_202142_1643274805540&orderno=22&sectionId=62791&sectionno=22"
+                }
+            ]
+        },
+        {
+            "type": "p",
+            "text": "This guide was prepared in December 2026 from the sources linked above; it does not assert a new 2026 amendment or a fixed national test price. Treatment decisions require an individual clinical assessment. Legal advice depends on your records and circumstances. The illustration is generated and does not show actual patients, doctors or a particular facility."
+        }
+    ],
+    "faqs": [
+        {
+            "q": "What is the HSG test full form?",
+            "a": "HSG stands for hysterosalpingography. It uses contrast and X-ray imaging to assess the uterine cavity and whether the fallopian tubes are open."
+        },
+        {
+            "q": "What is the HSG test cost in India?",
+            "a": "Prices vary by facility and what is included. There is no single national tariff. Ask for a current written quotation covering contrast, imaging, the report, consultations and any additional medicines or sedation."
+        },
+        {
+            "q": "Is an HSG test painful?",
+            "a": "It can cause cramping and discomfort, especially during catheter placement and contrast injection. Pain varies between people. Discuss appropriate pain relief with your clinician before the appointment."
+        },
+        {
+            "q": "On which day of the period is HSG done?",
+            "a": "It is generally scheduled after bleeding has finished and before ovulation. RadiologyInfo describes seven to ten days after the first day of the period. Confirm timing with your doctor, particularly for irregular cycles."
+        },
+        {
+            "q": "Is fasting required before HSG?",
+            "a": "Follow the facility’s instructions. Preparation may differ if sedation is planned. Ask about food, drink and medicines before the appointment rather than relying on a universal fasting rule."
+        },
+        {
+            "q": "Can HSG open blocked fallopian tubes?",
+            "a": "It can potentially open blocked tubes, but this is not guaranteed and it should not be marketed as a guaranteed treatment. Your doctor must interpret the findings and discuss any further evaluation."
+        },
+        {
+            "q": "Can I get pregnant after an HSG test?",
+            "a": "Pregnancy can occur afterwards, but HSG does not guarantee conception. Ask your doctor when to resume intercourse and what the results mean for your individual fertility plan."
+        },
+        {
+            "q": "Does a blocked-tube report mean I need IVF?",
+            "a": "Not automatically. The doctor should review which tube is affected, the interpretation of the images and other fertility factors before recommending further investigation or treatment."
+        },
+        {
+            "q": "Is HSG the same as IUI or IVF?",
+            "a": "No. HSG is an imaging investigation. IUI places prepared sperm in the uterus, while IVF involves fertilisation outside the body and embryo transfer."
+        },
+        {
+            "q": "Can HSG be performed during pregnancy?",
+            "a": "No. Tell the team if pregnancy is possible and obtain clinical advice before proceeding. HSG is also not performed with an active pelvic infection."
+        },
+        {
+            "q": "Which symptoms after HSG need medical attention?",
+            "a": "Severe or worsening pain, fever, heavy bleeding, foul-smelling discharge, persistent vomiting or fainting need prompt medical assessment. Difficulty breathing or a severe allergic reaction requires emergency care."
+        },
+        {
+            "q": "Does consent to HSG allow the clinic to start IVF?",
+            "a": "No. HSG consent is not blanket consent for separate treatment. If ART treatment is proposed, the ART Act’s counselling and written informed-consent requirements are relevant, and the proposed plan should be explained separately."
+        }
+    ],
+    "related": [
+        "amh-test-in-india",
+        "iui-treatment-cost-in-india",
+        "ivf-cost-in-india",
+        "is-ivf-painful-in-india"
+    ]
+},
   {
     slug: "amh-test-in-india",
     title: "AMH Test in India 2026: Cost, Normal Range by Age & What Low AMH Means",
