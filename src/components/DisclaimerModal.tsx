@@ -33,17 +33,19 @@ const DisclaimerModal = ({ onAccept, onReject }: DisclaimerModalProps) => {
           <AlertDialogTitle className="text-2xl font-playfair text-center text-primary">
             Important Legal Disclaimer
           </AlertDialogTitle>
-          <AlertDialogDescription className="text-base leading-relaxed text-foreground space-y-4 pt-4">
-            <p>
-              Lawyers and law offices are not allowed to solicit clients or advertise, 
-              according to the Bar Council of India's guidelines.
-            </p>
-            <p>
-              By clicking <span className="font-semibold text-gold">"I AGREE"</span>, 
-              you confirm that you are independently seeking information about{" "}
-              <span className="font-semibold">Infertility Legal Solutions</span> (Adv. Barkha Dwivedi) 
-              and that no solicitation or advertisement has been made by her or her associates.
-            </p>
+          <AlertDialogDescription asChild>
+            <div className="text-base leading-relaxed text-foreground space-y-4 pt-4">
+              <p>
+                Lawyers and law offices are not allowed to solicit clients or advertise,
+                according to the Bar Council of India's guidelines.
+              </p>
+              <p>
+                By clicking <span className="font-semibold text-gold">"I AGREE"</span>,
+                you confirm that you are independently seeking information about{" "}
+                <span className="font-semibold">Infertility Legal Solutions</span> (Adv. Barkha Dwivedi)
+                and that no solicitation or advertisement has been made by her or her associates.
+              </p>
+            </div>
           </AlertDialogDescription>
         </AlertDialogHeader>
         <AlertDialogFooter className="flex-col sm:flex-row gap-3">
